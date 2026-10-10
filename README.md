@@ -45,10 +45,10 @@ L'environnement est entièrement virtualisé sur **Oracle VM VirtualBox** au sei
 ## 🎯 Objectifs de TP et Compétences Mises en Œuvre
 
 - [x] **Étape 1 :** Déploiement de l'infrastructure de base (AD DS, Réseau et Target de stockage Linux Samba).
-- [ ] **Étape 2 :** Sauvegarde native Active Directory (System State avec Windows Server Backup) et restauration autoritaire DSRM.
-- [ ] **Étape 3 :** Déploiement de Veeam Backup & Replication Community Edition et sauvegarde par agent.
-- [ ] **Étape 4 :** Restauration granulaire au niveau objet avec Veeam Explorer pour Active Directory.
-- [ ] **Étape 5 :** Mise en place d'un dépôt immuable contre les Ransomwares (Linux Hardened Repository) et simulation de sinistre total (Bare-Metal Recovery).
+- [x] **Étape 2 :** Sauvegarde native Active Directory (System State avec Windows Server Backup) et restauration autoritaire DSRM.
+- [x] **Étape 3 :** Déploiement de Veeam Backup & Replication Community Edition et sauvegarde par agent.
+- [x] **Étape 4 :** Restauration granulaire au niveau objet avec Veeam Explorer pour Active Directory.
+- [x] **Étape 5 :** Mise en place d'un dépôt immuable contre les Ransomwares (Linux Hardened Repository) et simulation de sinistre total (Bare-Metal Recovery).
 
 ---
 
